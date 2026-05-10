@@ -33,6 +33,7 @@ The extension will prompt to install the [.NET SDK](https://aka.ms/sqlprojects-d
 
 ## Features
 
+- [Microsoft.Build.Sql SDK-style projects](https://aka.ms/sqlprojects)
 - [Develop and validate database objects using T-SQL](https://learn.microsoft.com/sql/tools/sql-database-projects/sql-database-projects#validation)
 - [Start from an existing database to get it in source control](https://learn.microsoft.com/sql/tools/sql-database-projects/tutorials/start-from-existing-database?pivots=sq1-visual-studio-code)
 - [Publish the database objects to a SQL Server or Azure SQL instance](https://learn.microsoft.com/sql/tools/sql-database-projects/sql-database-projects#deployment)
@@ -45,7 +46,6 @@ The extension will prompt to install the [.NET SDK](https://aka.ms/sqlprojects-d
 
 ### Preview Features
 
-- Microsoft.Build.Sql SDK-style projects
 - Generate SQL projects from OpenAPI/Swagger specs
 
 ## Settings
@@ -53,7 +53,7 @@ The extension will prompt to install the [.NET SDK](https://aka.ms/sqlprojects-d
 ### General Settings
 
 - `sqlDatabaseProjects.dotnetSDK Location`: The path to the folder containing the `dotnet` folder for the .NET SDK. If not set, the extension will attempt to find the .NET SDK on the system.
-- `sqlDatabaseProjects.microsoftBuildSqlVersion`: Version of Microsoft.Build.Sql binaries used when building SQL projects that are not SDK-style SQL projects. If not set, the extension will use Microsoft.Build.Sql 0.2.5-preview.
+- `sqlDatabaseProjects.microsoftBuildSqlVersion`: Version of Microsoft.Build.Sql binaries used when building SQL projects that are not SDK-style SQL projects. If not set, the extension will use Microsoft.Build.Sql 2.0.0.
 - `sqlDatabaseProjects.netCoreDoNotAsk`: When true, no longer prompts to install .NET SDK when a supported installation is not found.
 - `sqlDatabaseProjects.collapseProjectNodes`: Option to set the default state of the project nodes in the database projects view to collapsed. If not set, the extension will default to expanded.
 
