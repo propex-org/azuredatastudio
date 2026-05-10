@@ -33,7 +33,7 @@ export class SimpleWebServer {
 			this.bumpLastUsed();
 			const reqUrl = url.parse(req.url!, /* parseQueryString */ true);
 			const handler = reqUrl.pathname ? this.pathMappings.get(reqUrl.pathname) : undefined;
-			if (handler) {
+			if (typeof handler === 'function') {
 				return handler(req, reqUrl, res);
 			}
 
